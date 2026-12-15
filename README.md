@@ -1,4 +1,5 @@
 # B2B Lead Funnel: Which Lead Sources Turn Into Closed Deals?
+Contact: [LinkedIn](https://pl.linkedin.com/in/sylwiavogel)
 
 ## Business question
 Which lead sources convert marketing-qualified leads (MQLs) into closed deals best and fastest — and where should marketing budget and sales reps' time go?

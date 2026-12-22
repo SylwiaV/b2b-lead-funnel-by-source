@@ -8,12 +8,12 @@ Which lead sources convert marketing-qualified leads (MQLs) into closed deals be
 
 ## Data
 - Source: [Marketing Funnel by Olist — Kaggle](https://www.kaggle.com/datasets/olistbr/marketing-funnel-olist) — a Brazilian marketplace acquiring sellers (B2B)
-- `olist_marketing_qualified_leads_dataset.csv` — **8,000 MQLs** (first contact date, landing page, lead source)
-- `olist_closed_deals_dataset.csv` — **842 closed deals** (won date, business segment, lead type)
-- Period of first contact: [YYYY-MM – YYYY-MM]
+- `olist_marketing_qualified_leads_dataset.csv` - **8,000 MQLs** (first contact date, landing page, lead source)
+- `olist_closed_deals_dataset.csv` - **842 closed deals** (won date, business segment, lead type)
+- Period of first contact: 2017-06 - 2018-05
 - **Data quality checks:**
   - Closed deals without a matching lead: **0** ✅
-  - Leads with no known source ("unknown" + empty): **14.5%** — kept as separate rows, not dropped
+  - Leads with no known source ("unknown" + empty): **14.5%** - kept as separate rows, not dropped
   - Days to close range from 1 to 250+ → **median**, not mean
 
 ## Tools
@@ -40,7 +40,7 @@ Power BI Desktop — Power Query (types with locale, empty source → "(brak)"),
 ## Key insights
 1. **Search is the core of the funnel.** Organic and paid search bring 48.5% of leads but **55% of closed deals** (466), converting at ~12% and closing in about two weeks.
 2. **A tracking gap hides the best-converting source.** Leads with no known source are 14.5% of all leads but **23% of deals** (193), with the highest conversion (16–23%). The company cannot see where its best leads come from.
-3. **Social brings volume, not quality.** 17% of leads, but conversion of **5.6%** (half the average) and a **30-day** median to close — twice as long as the total. If social converted at the average rate (10.5%), that would mean **~67 more deals (+8%)** from the same leads.
+3. **Social brings volume, not quality.** 17% of leads, but conversion of **5.6%** (half the average) and a **30-day** median to close - twice as long as the total. If social converted at the average rate (10.5%), that would mean **~67 more deals (+8%)** from the same leads.
 
 ## Recommendation
 - **Fix source tracking first:** consistent UTM tagging and a mandatory lead-source field in the CRM. Without it, budget decisions ignore almost a quarter of deals.
@@ -48,13 +48,13 @@ Power BI Desktop — Power Query (types with locale, empty source → "(brak)"),
 
 ## Limitations
 - No channel costs → no CAC or ROI; a cheap channel with low conversion may still pay off.
-- Small groups (display, other, other_publicities, empty source: < 150 leads, < 15 deals) — their rates and medians are unstable.
+- Small groups (display, other, other_publicities, empty source: < 150 leads, < 15 deals) - their rates and medians are unstable.
 - Conversion by source is a correlation, not the causal effect of a channel; lead quality may differ by segment.
 - Only won deals are available — no data on lost opportunities or deal value.
 
 ## What I'd do next
-- Conversion by **business segment** and **lead type** — is social weak overall, or only in some segments?
-- Monthly MQL cohorts — did conversion change over time?
+- Conversion by **business segment** and **lead type** - is social weak overall, or only in some segments?
+- Monthly MQL cohorts - did conversion change over time?
 - Join with the Olist orders dataset to compare sellers' revenue by original lead source (lead value, not just count)
 
 ## Files

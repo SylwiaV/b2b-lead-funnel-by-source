@@ -48,7 +48,7 @@ Power BI Desktop — Power Query (types with locale, empty source → "(brak)"),
 
 ## Limitations
 - No channel costs → no CAC or ROI; a cheap channel with low conversion may still pay off.
-- Small groups (display, other, other_publicities, empty source: < 150 leads, < 15 deals) - their rates and medians are unstable.
+- Small groups (display, other, other_publicities, empty source: ≤ 150 leads, < 15 deals) - their rates and medians are unstable.
 - Conversion by source is a correlation, not the causal effect of a channel; lead quality may differ by segment.
 - Only won deals are available — no data on lost opportunities or deal value.
 
